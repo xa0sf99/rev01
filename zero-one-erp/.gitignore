@@ -1,0 +1,54 @@
+# Zero One ERP - .gitignore
+
+# متغيرات البيئة الحساسة
+.env
+.env.local
+.env.production
+
+# ملفات السجلات
+storage/logs/*.log
+storage/logs/*.*
+
+# الملفات المؤقتة
+*.tmp
+*.cache
+*.swp
+*.swo
+*~
+
+# ملفات النسخ الاحتياطي
+*.bak
+*.backup
+*.sql.gz
+
+# مجلدات النظام
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ملفات IDE
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+
+# Composer (إذا استخدم لاحقاً)
+vendor/
+composer.lock
+
+# Node modules (إذا استخدم لاحقاً)
+node_modules/
+package-lock.json
+
+# ملفات الاختبار
+phpunit.xml
+.phpunit.result.cache
+
+# الشهادات والمفاتيح الخاصة
+*.key
+*.pem
+*.crt
+ssl/
+
+# قاعدة البيانات المحلية (اختياري)
+database/local_*.sql
